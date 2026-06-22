@@ -1,0 +1,410 @@
+2026-06-15 16:22:45,322 [DEBUG] [Thread-3] db.connection - Processed request successfully.
+2026-06-15 16:22:47,385 [INFO] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:22:51,451 [WARN] [Thread-10] core.engine - Processed request successfully.
+2026-06-15 16:22:51,651 [INFO] [Thread-10] api.router - Processed request successfully.
+2026-06-15 16:22:53,025 [WARN] [Thread-2] api.router - Processed request successfully.
+2026-06-15 16:22:55,698 [INFO] [Thread-5] db.connection - Processed request successfully.
+2026-06-15 16:22:56,321 [ERROR] [Thread-5] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:22:56,973 [WARN] [Thread-10] core.engine - Processed request successfully.
+2026-06-15 16:22:58,188 [INFO] [Thread-6] api.router - Processed request successfully.
+2026-06-15 16:23:02,409 [CRITICAL] [Thread-10] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:02,913 [DEBUG] [Thread-4] auth.service - Processed request successfully.
+2026-06-15 16:23:03,403 [INFO] [Thread-6] auth.service - Processed request successfully.
+2026-06-15 16:23:04,589 [WARN] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:23:07,810 [INFO] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:23:08,187 [DEBUG] [Thread-7] api.router - Processed request successfully.
+2026-06-15 16:23:12,715 [INFO] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:23:16,469 [INFO] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:23:20,783 [INFO] [Thread-7] core.engine - Processed request successfully.
+2026-06-15 16:23:20,930 [DEBUG] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:23:25,017 [INFO] [Thread-1] db.connection - Processed request successfully.
+2026-06-15 16:23:25,201 [ERROR] [Thread-6] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:27,911 [WARN] [Thread-10] core.engine - Processed request successfully.
+2026-06-15 16:23:32,177 [INFO] [Thread-7] api.router - Processed request successfully.
+2026-06-15 16:23:33,426 [ERROR] [Thread-9] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:33,915 [DEBUG] [Thread-2] auth.service - Processed request successfully.
+2026-06-15 16:23:35,773 [ERROR] [Thread-5] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:36,819 [WARN] [Thread-10] db.connection - Processed request successfully.
+2026-06-15 16:23:40,364 [ERROR] [Thread-6] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:40,786 [DEBUG] [Thread-3] db.connection - Processed request successfully.
+2026-06-15 16:23:45,429 [CRITICAL] [Thread-4] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:48,310 [DEBUG] [Thread-7] core.engine - Processed request successfully.
+2026-06-15 16:23:52,139 [CRITICAL] [Thread-6] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:23:54,562 [WARN] [Thread-9] db.connection - Processed request successfully.
+2026-06-15 16:23:55,734 [INFO] [Thread-9] auth.service - Processed request successfully.
+2026-06-15 16:24:00,594 [ERROR] [Thread-6] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:00,788 [WARN] [Thread-8] core.engine - Processed request successfully.
+2026-06-15 16:24:02,501 [ERROR] [Thread-3] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:02,631 [WARN] [Thread-6] db.connection - Processed request successfully.
+2026-06-15 16:24:06,187 [ERROR] [Thread-1] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:11,116 [DEBUG] [Thread-2] auth.service - Processed request successfully.
+2026-06-15 16:24:11,769 [INFO] [Thread-4] db.connection - Processed request successfully.
+2026-06-15 16:24:12,813 [DEBUG] [Thread-8] auth.service - Processed request successfully.
+2026-06-15 16:24:17,545 [INFO] [Thread-8] auth.service - Processed request successfully.
+2026-06-15 16:24:21,477 [CRITICAL] [Thread-8] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:21,708 [ERROR] [Thread-2] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:25,358 [WARN] [Thread-7] core.engine - Processed request successfully.
+2026-06-15 16:24:26,920 [INFO] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:24:28,929 [DEBUG] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:24:30,008 [INFO] [Thread-6] core.engine - Processed request successfully.
+2026-06-15 16:24:34,033 [INFO] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:24:34,328 [CRITICAL] [Thread-9] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:37,993 [INFO] [Thread-3] api.router - Processed request successfully.
+2026-06-15 16:24:38,209 [DEBUG] [Thread-9] core.engine - Processed request successfully.
+2026-06-15 16:24:39,274 [DEBUG] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:24:43,230 [ERROR] [Thread-1] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:24:43,854 [INFO] [Thread-6] api.router - Processed request successfully.
+2026-06-15 16:24:48,557 [DEBUG] [Thread-2] api.router - Processed request successfully.
+2026-06-15 16:24:52,164 [DEBUG] [Thread-5] core.engine - Processed request successfully.
+2026-06-15 16:24:55,337 [INFO] [Thread-3] auth.service - Processed request successfully.
+2026-06-15 16:25:00,069 [DEBUG] [Thread-2] core.engine - Processed request successfully.
+2026-06-15 16:25:02,055 [CRITICAL] [Thread-2] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:06,591 [CRITICAL] [Thread-3] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:08,191 [INFO] [Thread-10] api.router - Processed request successfully.
+2026-06-15 16:25:10,204 [INFO] [Thread-1] core.engine - Processed request successfully.
+2026-06-15 16:25:11,251 [ERROR] [Thread-6] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:12,080 [INFO] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:25:12,741 [CRITICAL] [Thread-2] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:15,322 [INFO] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:25:20,178 [INFO] [Thread-2] core.engine - Processed request successfully.
+2026-06-15 16:25:22,708 [INFO] [Thread-10] auth.service - Processed request successfully.
+2026-06-15 16:25:23,584 [ERROR] [Thread-2] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:26,983 [INFO] [Thread-5] core.engine - Processed request successfully.
+2026-06-15 16:25:28,961 [INFO] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:25:31,543 [WARN] [Thread-4] core.engine - Processed request successfully.
+2026-06-15 16:25:33,758 [DEBUG] [Thread-4] auth.service - Processed request successfully.
+2026-06-15 16:25:38,172 [INFO] [Thread-1] core.engine - Processed request successfully.
+2026-06-15 16:25:42,435 [DEBUG] [Thread-8] core.engine - Processed request successfully.
+2026-06-15 16:25:43,880 [CRITICAL] [Thread-7] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:45,765 [CRITICAL] [Thread-9] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:48,365 [WARN] [Thread-8] auth.service - Processed request successfully.
+2026-06-15 16:25:48,989 [INFO] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:25:53,216 [CRITICAL] [Thread-2] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:56,052 [ERROR] [Thread-4] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:58,380 [ERROR] [Thread-3] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:58,668 [ERROR] [Thread-7] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:25:59,218 [DEBUG] [Thread-2] db.connection - Processed request successfully.
+2026-06-15 16:26:02,898 [WARN] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:26:07,775 [ERROR] [Thread-3] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:10,101 [INFO] [Thread-3] core.engine - Processed request successfully.
+2026-06-15 16:26:10,642 [WARN] [Thread-9] db.connection - Processed request successfully.
+2026-06-15 16:26:12,081 [ERROR] [Thread-10] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:13,471 [INFO] [Thread-8] core.engine - Processed request successfully.
+2026-06-15 16:26:15,785 [CRITICAL] [Thread-8] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:20,186 [ERROR] [Thread-5] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:23,481 [INFO] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:26:27,889 [INFO] [Thread-4] core.engine - Processed request successfully.
+2026-06-15 16:26:29,246 [ERROR] [Thread-10] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:30,002 [INFO] [Thread-4] core.engine - Processed request successfully.
+2026-06-15 16:26:31,190 [INFO] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:26:35,572 [DEBUG] [Thread-6] auth.service - Processed request successfully.
+2026-06-15 16:26:38,470 [INFO] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:26:38,952 [WARN] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:26:42,986 [ERROR] [Thread-4] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:46,931 [CRITICAL] [Thread-7] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:49,851 [INFO] [Thread-4] auth.service - Processed request successfully.
+2026-06-15 16:26:53,011 [ERROR] [Thread-9] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:54,855 [ERROR] [Thread-4] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:26:59,185 [DEBUG] [Thread-7] db.connection - Processed request successfully.
+2026-06-15 16:27:01,079 [INFO] [Thread-2] db.connection - Processed request successfully.
+2026-06-15 16:27:02,683 [CRITICAL] [Thread-5] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:07,340 [INFO] [Thread-7] api.router - Processed request successfully.
+2026-06-15 16:27:08,599 [INFO] [Thread-10] api.router - Processed request successfully.
+2026-06-15 16:27:10,924 [CRITICAL] [Thread-4] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:12,911 [ERROR] [Thread-6] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:15,189 [CRITICAL] [Thread-4] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:19,688 [ERROR] [Thread-6] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:22,006 [DEBUG] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:27:25,178 [INFO] [Thread-3] core.engine - Processed request successfully.
+2026-06-15 16:27:27,679 [WARN] [Thread-10] auth.service - Processed request successfully.
+2026-06-15 16:27:27,802 [CRITICAL] [Thread-6] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:27,988 [INFO] [Thread-10] core.engine - Processed request successfully.
+2026-06-15 16:27:30,691 [WARN] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:27:32,362 [WARN] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:27:37,131 [INFO] [Thread-3] api.router - Processed request successfully.
+2026-06-15 16:27:39,173 [INFO] [Thread-1] api.router - Processed request successfully.
+2026-06-15 16:27:41,177 [ERROR] [Thread-6] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:45,097 [DEBUG] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:27:49,612 [ERROR] [Thread-10] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:50,107 [CRITICAL] [Thread-9] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:51,596 [ERROR] [Thread-8] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:27:53,829 [DEBUG] [Thread-8] auth.service - Processed request successfully.
+2026-06-15 16:27:57,102 [INFO] [Thread-4] api.router - Processed request successfully.
+2026-06-15 16:28:01,478 [WARN] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:28:05,357 [WARN] [Thread-3] core.engine - Processed request successfully.
+2026-06-15 16:28:10,339 [ERROR] [Thread-2] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:28:10,490 [INFO] [Thread-6] auth.service - Processed request successfully.
+2026-06-15 16:28:14,854 [WARN] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:28:18,716 [INFO] [Thread-9] core.engine - Processed request successfully.
+2026-06-15 16:28:21,856 [ERROR] [Thread-3] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:28:23,956 [INFO] [Thread-4] auth.service - Processed request successfully.
+2026-06-15 16:28:27,630 [DEBUG] [Thread-1] api.router - Processed request successfully.
+2026-06-15 16:28:30,697 [DEBUG] [Thread-9] auth.service - Processed request successfully.
+2026-06-15 16:28:31,534 [INFO] [Thread-8] core.engine - Processed request successfully.
+2026-06-15 16:28:35,297 [CRITICAL] [Thread-6] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:28:39,123 [WARN] [Thread-10] db.connection - Processed request successfully.
+2026-06-15 16:28:41,049 [WARN] [Thread-5] core.engine - Processed request successfully.
+2026-06-15 16:28:41,313 [DEBUG] [Thread-6] api.router - Processed request successfully.
+2026-06-15 16:28:42,373 [CRITICAL] [Thread-8] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:28:46,021 [DEBUG] [Thread-3] auth.service - Processed request successfully.
+2026-06-15 16:28:50,464 [INFO] [Thread-6] api.router - Processed request successfully.
+2026-06-15 16:28:53,471 [INFO] [Thread-9] auth.service - Processed request successfully.
+2026-06-15 16:28:54,945 [INFO] [Thread-8] api.router - Processed request successfully.
+2026-06-15 16:28:58,259 [ERROR] [Thread-5] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:03,022 [INFO] [Thread-3] core.engine - Processed request successfully.
+2026-06-15 16:29:08,003 [ERROR] [Thread-4] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:09,774 [ERROR] [Thread-2] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:14,137 [CRITICAL] [Thread-5] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:18,582 [WARN] [Thread-4] db.connection - Processed request successfully.
+2026-06-15 16:29:19,548 [ERROR] [Thread-3] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:23,549 [WARN] [Thread-9] core.engine - Processed request successfully.
+2026-06-15 16:29:27,706 [CRITICAL] [Thread-5] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:30,439 [ERROR] [Thread-7] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:34,756 [CRITICAL] [Thread-4] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:35,056 [WARN] [Thread-3] api.router - Processed request successfully.
+2026-06-15 16:29:35,592 [INFO] [Thread-1] core.engine - Processed request successfully.
+2026-06-15 16:29:40,155 [INFO] [Thread-6] db.connection - Processed request successfully.
+2026-06-15 16:29:45,092 [DEBUG] [Thread-8] core.engine - Processed request successfully.
+2026-06-15 16:29:45,203 [ERROR] [Thread-2] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:49,812 [INFO] [Thread-10] api.router - Processed request successfully.
+2026-06-15 16:29:53,840 [CRITICAL] [Thread-6] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:57,472 [ERROR] [Thread-3] api.router - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:29:57,664 [DEBUG] [Thread-8] auth.service - Processed request successfully.
+2026-06-15 16:30:01,794 [DEBUG] [Thread-4] core.engine - Processed request successfully.
+2026-06-15 16:30:06,246 [WARN] [Thread-9] api.router - Processed request successfully.
+2026-06-15 16:30:09,305 [CRITICAL] [Thread-1] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:09,625 [WARN] [Thread-10] core.engine - Processed request successfully.
+2026-06-15 16:30:14,405 [WARN] [Thread-6] db.connection - Processed request successfully.
+2026-06-15 16:30:15,508 [ERROR] [Thread-1] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:18,782 [ERROR] [Thread-7] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:21,413 [INFO] [Thread-3] auth.service - Processed request successfully.
+2026-06-15 16:30:22,550 [ERROR] [Thread-2] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:25,620 [DEBUG] [Thread-1] auth.service - Processed request successfully.
+2026-06-15 16:30:26,724 [CRITICAL] [Thread-8] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:31,364 [WARN] [Thread-5] db.connection - Processed request successfully.
+2026-06-15 16:30:32,931 [WARN] [Thread-3] auth.service - Processed request successfully.
+2026-06-15 16:30:37,316 [INFO] [Thread-10] auth.service - Processed request successfully.
+2026-06-15 16:30:41,142 [WARN] [Thread-1] api.router - Processed request successfully.
+2026-06-15 16:30:46,063 [ERROR] [Thread-1] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:47,834 [INFO] [Thread-3] auth.service - Processed request successfully.
+2026-06-15 16:30:48,142 [CRITICAL] [Thread-7] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:52,480 [CRITICAL] [Thread-2] core.engine - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:30:56,982 [DEBUG] [Thread-6] auth.service - Processed request successfully.
+2026-06-15 16:31:01,563 [INFO] [Thread-8] db.connection - Processed request successfully.
+2026-06-15 16:31:04,978 [INFO] [Thread-3] api.router - Processed request successfully.
+2026-06-15 16:31:06,323 [INFO] [Thread-9] core.engine - Processed request successfully.
+2026-06-15 16:31:08,679 [ERROR] [Thread-2] db.connection - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
+2026-06-15 16:31:10,709 [DEBUG] [Thread-6] auth.service - Processed request successfully.
+2026-06-15 16:31:11,250 [INFO] [Thread-7] auth.service - Processed request successfully.
+2026-06-15 16:31:14,459 [INFO] [Thread-2] auth.service - Processed request successfully.
+2026-06-15 16:31:16,145 [ERROR] [Thread-9] auth.service - Operation failed.
+Traceback (most recent call last):
+  File "main.py", line 42, in <module>
+ValueError: invalid input
