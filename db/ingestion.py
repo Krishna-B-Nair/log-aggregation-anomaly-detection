@@ -1,5 +1,7 @@
 import sqlite3
 import logging
+from typing import Any, Dict, List
+
 
 logger = logging.getLogger(__name__)
 
@@ -39,3 +41,13 @@ def update_run_stats(conn: sqlite3.Connection, run_id: int, entries_parsed: int,
     except sqlite3.Error as e:
         logger.error("Failed to update stats for run_id %d: %s", run_id, e)
         raise
+
+def get_ingestion_runs(conn: sqlite3.Connection, limit: int = 100) -> List[Dict[str, Any]]:
+    """
+    Retrieves all ingestion runs ordered by the most recent.
+    """
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    # Assuming run_date or a similar timestamp field exists, fallback to id if not
+    cursor.execute("SELECT * FROM ingestion_runs ORDER BY id DESC LIMIT ?", (limit,))
+    return [dict(row) for row in cursor.fetchall()]

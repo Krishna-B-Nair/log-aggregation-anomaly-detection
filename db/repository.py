@@ -132,3 +132,95 @@ def get_anomalies(conn: sqlite3.Connection, limit: int = 100) -> List[Dict[str, 
     cursor = conn.cursor()
     cursor.execute("SELECT * FROM anomalies ORDER BY detected_at DESC LIMIT ?", (limit,))
     return [dict(row) for row in cursor.fetchall()]
+def get_alert_rules(conn: sqlite3.Connection) -> List[Dict[str, Any]]:
+    """
+    Retrieves all configured alert rules from the database.
+    """
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    cursor.execute("SELECT * FROM alert_rules")
+    return [dict(row) for row in cursor.fetchall()]
+
+def get_last_anomaly_time(conn: sqlite3.Connection, rule_id: int) -> Optional[str]:
+    """
+    Gets the detected_at timestamp of the most recent anomaly triggered by a specific rule.
+    Useful for checking cooldown periods.
+    """
+    cursor = conn.cursor()
+    # Assuming Day 1 schema defaults trigger timestamps to 'detected_at'
+    # Using MAX(detected_at) gets the latest chronological string assuming ISO8601 or SQLite format
+    cursor.execute("""
+        SELECT MAX(detected_at) FROM anomalies 
+        WHERE rule_id = ?
+    """, (rule_id,))
+    row = cursor.fetchone()
+    return row[0] if row else None
+def get_logs_filtered(
+    conn: sqlite3.Connection,
+    severity: Optional[str] = None,
+    source_ip: Optional[str] = None,
+    start_time: Optional[str] = None,
+    end_time: Optional[str] = None,
+    format_type: Optional[str] = None,
+    status_code: Optional[int] = None,
+    limit: int = 100
+) -> List[Dict[str, Any]]:
+    """Retrieves log entries matching dynamic optional filters."""
+    query = "SELECT * FROM log_entries WHERE 1=1"
+    params: List[Any] = []
+    
+    if severity:
+        query += " AND level = ?"
+        params.append(severity.upper())
+    if source_ip:
+        query += " AND source_ip = ?"
+        params.append(source_ip)
+    if start_time:
+        query += " AND timestamp >= ?"
+        params.append(start_time)
+    if end_time:
+        query += " AND timestamp <= ?"
+        params.append(end_time)
+    if format_type:
+        query += " AND format_type = ?"
+        params.append(format_type)
+    if status_code:
+        query += " AND status_code = ?"
+        params.append(status_code)
+
+    query += " ORDER BY timestamp DESC LIMIT ?"
+    params.append(limit)
+
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    cursor.execute(query, params)
+    return [dict(row) for row in cursor.fetchall()]
+
+def get_anomalies_filtered(
+    conn: sqlite3.Connection,
+    severity: Optional[str] = None,
+    start_time: Optional[str] = None,
+    end_time: Optional[str] = None,
+    limit: int = 100
+) -> List[Dict[str, Any]]:
+    """Retrieves anomalies matching dynamic optional filters."""
+    query = "SELECT * FROM anomalies WHERE 1=1"
+    params: List[Any] = []
+    
+    if severity:
+        query += " AND severity = ?"
+        params.append(severity.upper())
+    if start_time:
+        query += " AND detected_at >= ?"
+        params.append(start_time)
+    if end_time:
+        query += " AND detected_at <= ?"
+        params.append(end_time)
+
+    query += " ORDER BY detected_at DESC LIMIT ?"
+    params.append(limit)
+
+    conn.row_factory = sqlite3.Row
+    cursor = conn.cursor()
+    cursor.execute(query, params)
+    return [dict(row) for row in cursor.fetchall()]
