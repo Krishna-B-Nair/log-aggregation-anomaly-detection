@@ -224,3 +224,82 @@ def get_anomalies_filtered(
     cursor = conn.cursor()
     cursor.execute(query, params)
     return [dict(row) for row in cursor.fetchall()]
+# ... (existing imports and functions remain unchanged)
+
+# --- NEW METHODS FOR DAY 11 ---
+
+def get_total_logs_count(conn: sqlite3.Connection) -> int:
+    """Gets the absolute total count of log entries."""
+    cursor = conn.cursor()
+    cursor.execute("SELECT COUNT(*) FROM log_entries")
+    return cursor.fetchone()[0]
+
+def get_severity_breakdown(conn: sqlite3.Connection) -> Dict[str, int]:
+    """Gets a count of logs grouped by severity level."""
+    cursor = conn.cursor()
+    cursor.execute("SELECT level, COUNT(*) FROM log_entries GROUP BY level")
+    return {row[0]: row[1] for row in cursor.fetchall() if row[0]}
+
+def get_top_error_endpoints(conn: sqlite3.Connection, limit: int = 5) -> List[Dict[str, Any]]:
+    """Gets the top endpoints generating 4xx and 5xx errors."""
+    cursor = conn.cursor()
+    cursor.execute("""
+        SELECT path, COUNT(*) as count 
+        FROM log_entries 
+        WHERE status_code >= 400 AND path IS NOT NULL
+        GROUP BY path 
+        ORDER BY count DESC LIMIT ?
+    """, (limit,))
+    return [{"path": row[0], "count": row[1]} for row in cursor.fetchall()]
+
+def get_top_source_ips(conn: sqlite3.Connection, limit: int = 5) -> List[Dict[str, Any]]:
+    """Gets the top source IPs by request volume."""
+    cursor = conn.cursor()
+    cursor.execute("""
+        SELECT source_ip, COUNT(*) as count 
+        FROM log_entries 
+        WHERE source_ip IS NOT NULL
+        GROUP BY source_ip 
+        ORDER BY count DESC LIMIT ?
+    """, (limit,))
+    return [{"source_ip": row[0], "count": row[1]} for row in cursor.fetchall()]
+
+def insert_alert_rule(
+    conn: sqlite3.Connection,
+    name: str,
+    description: str,
+    condition_type: str,
+    threshold: int,
+    window_mins: int,
+    severity: str,
+    cooldown_mins: int = 5
+) -> int:
+    """Inserts a new alert rule into the database."""
+    query = """
+        INSERT INTO alert_rules (
+            name,
+            description,
+            condition_type,
+            threshold,
+            window_mins,
+            severity,
+            cooldown_mins
+        )
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+    """
+    cursor = conn.cursor()
+    cursor.execute(query, (
+        name,
+        description,
+        condition_type,
+        threshold,
+        window_mins,
+        severity,
+        cooldown_mins
+    ))
+    return cursor.lastrowid
+def delete_alert_rule(conn: sqlite3.Connection, rule_id: int) -> bool:
+    """Deletes an alert rule by ID. Returns True if a row was deleted."""
+    cursor = conn.cursor()
+    cursor.execute("DELETE FROM alert_rules WHERE id = ?", (rule_id,))
+    return cursor.rowcount > 0
