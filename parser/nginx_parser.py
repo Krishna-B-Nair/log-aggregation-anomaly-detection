@@ -14,7 +14,10 @@ class NginxParser(BaseParser):
             r'(?P<status>\d{3}) (?P<bytes>\d+|-) "[^"]*" "[^"]*" '
             r'(?P<request_time>\S+) (?P<upstream_time>\S+)'
         )
-
+        
+    def can_parse(self, line: str) -> bool:
+        return bool(self.pattern.search(line))
+    
     def parse_line(self, line: str) -> dict[str, Any] | None:
         """Extract fields from an Nginx log line and normalize timestamp."""
         match = self.pattern.search(line)

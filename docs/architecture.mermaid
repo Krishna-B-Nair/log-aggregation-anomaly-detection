@@ -1,0 +1,242 @@
+```mermaid
+flowchart TD
+
+%% ==========================
+%% Users
+%% ==========================
+
+Developer([Developer / Operations Team])
+APIClient([REST API Client])
+CLIUser([CLI User])
+
+%% ==========================
+%% Log Sources
+%% ==========================
+
+subgraph LogSources["Log Sources"]
+    Apache[Apache Logs]
+    Nginx[Nginx Logs]
+    App[Application Logs]
+end
+
+%% ==========================
+%% Ingestion Layer
+%% ==========================
+
+subgraph Ingestion["Ingestion Layer"]
+
+Watcher[Watchdog File Monitor]
+
+ManualCLI["CLI Ingest Command"]
+
+ManualAPI["POST /ingest"]
+
+Orchestrator["Parser Orchestrator"]
+
+end
+
+%% ==========================
+%% Parsing Layer
+%% ==========================
+
+subgraph Parsing["Parsing Layer"]
+
+Detector["Log Format Detection"]
+
+BaseParser["BaseParser (Abstract Class)"]
+
+ApacheParser["Apache Parser"]
+
+NginxParser["Nginx Parser"]
+
+AppParser["Application Parser"]
+
+Validator["Validation & Normalization"]
+
+end
+
+%% ==========================
+%% Storage Layer
+%% ==========================
+
+subgraph Database["SQLite Database"]
+
+LogEntries[(log_entries)]
+
+IngestionRuns[(ingestion_runs)]
+
+AlertRules[(alert_rules)]
+
+Anomalies[(anomalies)]
+
+end
+
+%% ==========================
+%% Detection Layer
+%% ==========================
+
+subgraph Detection["Detection Engine"]
+
+Sliding["Sliding Window Detector"]
+
+RuleEngine["Rule Engine"]
+
+Cooldown["Cooldown Logic"]
+
+end
+
+%% ==========================
+%% API Layer
+%% ==========================
+
+subgraph API["Flask REST API"]
+
+LogsAPI["GET /logs"]
+
+AnomalyAPI["GET /anomalies"]
+
+RunsAPI["GET /ingestion/runs"]
+
+StatsAPI["GET /stats/summary"]
+
+RulesAPI["GET /rules"]
+
+CreateRule["POST /rules"]
+
+DeleteRule["DELETE /rules/<id>"]
+
+end
+
+%% ==========================
+%% CLI Layer
+%% ==========================
+
+subgraph CLI["Command Line Interface"]
+
+CLIIngest["ingest"]
+
+CLIQuery["query"]
+
+CLIStats["stats"]
+
+CLIAnomalies["anomalies"]
+
+CLIRules["rules"]
+
+end
+
+%% ==========================
+%% Flow
+%% ==========================
+
+Apache --> Watcher
+Nginx --> Watcher
+App --> Watcher
+
+Developer --> ManualCLI
+Developer --> ManualAPI
+
+ManualCLI --> Orchestrator
+ManualAPI --> Orchestrator
+
+Watcher --> Orchestrator
+
+Orchestrator --> Detector
+
+Detector --> ApacheParser
+Detector --> NginxParser
+Detector --> AppParser
+
+ApacheParser --> BaseParser
+NginxParser --> BaseParser
+AppParser --> BaseParser
+
+BaseParser --> Validator
+
+Validator --> LogEntries
+
+Validator --> IngestionRuns
+
+LogEntries --> Sliding
+
+AlertRules --> RuleEngine
+
+Sliding --> RuleEngine
+
+RuleEngine --> Cooldown
+
+Cooldown --> Anomalies
+
+%% ==========================
+%% REST API
+%% ==========================
+
+APIClient --> LogsAPI
+APIClient --> AnomalyAPI
+APIClient --> RunsAPI
+APIClient --> StatsAPI
+APIClient --> RulesAPI
+APIClient --> CreateRule
+APIClient --> DeleteRule
+
+LogsAPI --> LogEntries
+
+AnomalyAPI --> Anomalies
+
+RunsAPI --> IngestionRuns
+
+StatsAPI --> LogEntries
+
+StatsAPI --> Anomalies
+
+RulesAPI --> AlertRules
+
+CreateRule --> AlertRules
+
+DeleteRule --> AlertRules
+
+%% ==========================
+%% CLI
+%% ==========================
+
+CLIUser --> CLIIngest
+CLIUser --> CLIQuery
+CLIUser --> CLIStats
+CLIUser --> CLIAnomalies
+CLIUser --> CLIRules
+
+CLIIngest --> Orchestrator
+
+CLIQuery --> LogEntries
+
+CLIStats --> LogEntries
+
+CLIStats --> Anomalies
+
+CLIAnomalies --> Anomalies
+
+CLIRules --> AlertRules
+
+%% ==========================
+%% Styling
+%% ==========================
+
+classDef ingest fill:#E3F2FD,stroke:#1E88E5,stroke-width:2px;
+classDef parser fill:#E8F5E9,stroke:#43A047,stroke-width:2px;
+classDef db fill:#FFF8E1,stroke:#FB8C00,stroke-width:2px;
+classDef detect fill:#FCE4EC,stroke:#D81B60,stroke-width:2px;
+classDef api fill:#F3E5F5,stroke:#8E24AA,stroke-width:2px;
+classDef cli fill:#ECEFF1,stroke:#546E7A,stroke-width:2px;
+
+class Watcher,ManualCLI,ManualAPI,Orchestrator ingest;
+
+class Detector,BaseParser,ApacheParser,NginxParser,AppParser,Validator parser;
+
+class LogEntries,IngestionRuns,AlertRules,Anomalies db;
+
+class Sliding,RuleEngine,Cooldown detect;
+
+class LogsAPI,AnomalyAPI,RunsAPI,StatsAPI,RulesAPI,CreateRule,DeleteRule api;
+
+class CLIIngest,CLIQuery,CLIStats,CLIAnomalies,CLIRules cli;
+```

@@ -18,6 +18,12 @@ class BaseParser(ABC):
             or None if the line is a continuation or malformed.
         """
         pass
+    @abstractmethod
+    def can_parse(self, line: str) -> bool:
+        """
+        Returns True if this parser recognizes the log format.
+        """
+        pass
 
     def flush(self) -> dict[str, Any] | None:
         """
@@ -28,3 +34,4 @@ class BaseParser(ABC):
             A dictionary of the buffered log entry, or None if empty.
         """
         return None
+    

@@ -48,11 +48,24 @@ class AppParser(BaseParser):
             data["message"] = data["message"].strip()
             
             self._buffer = data
+            self._buffer = {
+                "source_ip": None,
+                "timestamp": data["timestamp"],
+                "method": None,
+                "path": None,
+                "status_code": None,
+                "level": data["level"],
+                "message": data["message"],
+                "raw_log": line.rstrip(),
+                "format_type": "APP",
+            }
             return completed_log
         else:
             if self._buffer is not None:
                 self._buffer["message"] += f"\n{line.rstrip()}"
             return None
+    def can_parse(self, line: str) -> bool:
+        return bool(self.pattern.search(line))
 
     def flush(self) -> dict[str, Any] | None:
         """Return and clear the final buffered log entry."""

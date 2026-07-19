@@ -13,7 +13,8 @@ class ApacheParser(BaseParser):
             r'"(?P<method>[A-Z]+) (?P<path>\S+) HTTP/\d\.\d" '
             r'(?P<status>\d{3}) (?P<bytes>\d+|-)'
         )
-
+    def can_parse(self, line: str) -> bool:
+        return bool(self.pattern.search(line))
     def parse_line(self, line: str) -> dict[str, Any] | None:
         """Extract fields from an Apache log line and normalize timestamp."""
         match = self.pattern.search(line)
